@@ -1,0 +1,60 @@
+# DevNexus - .gitignore
+
+# Node.js dependencies
+node_modules/
+
+# Next.js build files
+.next/
+out/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables (sensitive files)
+.env
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+
+# Prisma generated folders (migrations optional)
+prisma/migrations/
+
+# Database files (if any local DB used temporarily)
+*.sqlite
+*.db
+
+# Deployment-specific folders
+.vercel
+
+# Editor folders
+.vscode/
+
+# Build outputs
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Mac system files
+.DS_Store
+
+# Linux swap files
+*.swp
+
+# IDE-specific files
+.idea/
+
+# Jest test reports (optional)
+jest-html-reporters-*.html
+
+# Sonner notification cache (optional)
+.sonner
+
+# OS temporary files
+Thumbs.db
